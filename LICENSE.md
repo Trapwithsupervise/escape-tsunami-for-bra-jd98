@@ -1,4 +1,4 @@
-#  
+#  Inteligente brainrot evolution scripts es el mejor brainrot evolution scripts con muerte instantánea y invisibilidad. Seguro, confiable y optimizado para el máximo rendimiento.
 
 
 
